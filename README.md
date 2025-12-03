@@ -1,0 +1,2 @@
+# autowinner
+everygodd
